@@ -1,0 +1,11 @@
+{
+  "n_reviews": 200,
+  "vader_compound_mean": 0.537742,
+  "vader_compound_median": 0.73275,
+  "counts": {
+    "positive": 170,
+    "neutral": 8,
+    "negative": 22
+  },
+  "rating_vs_compound_correlation": 0.8302423057667067
+}

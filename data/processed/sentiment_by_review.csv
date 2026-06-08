@@ -1,0 +1,451 @@
+row_id,iso_date,rating,text_en,vader_neg,vader_neu,vader_pos,vader_compound,sentiment_label,rating_derived_label
+R001,2025-09-02T16:11:04Z,1.0,"You will pay full insurance coverage, which is quite high compared to other countries, 55€ per day (price for insurance only), but for that you will get a car with almost no tread in an area with winding and mountainous roads. So quite a risk with safety, especially when it is wet.",0.12,0.817,0.063,-0.3234,negative,negative
+R002,2025-09-02T07:52:51Z,1.0,"There is no point in taking the car from here. The car booked on wizz air is already at a high price, there is no explanation about extra insurance in the email. Then in the middle of the night they want another 260.00 Euro for insurance. Total over 400 euros. Crazy.
+Good thing I didn't leave the 2000 euro block on my creditcard either, because who knows what scratches there were later. I gave up and left by taxi. The guy was nice and took us back to the airport.",0.097,0.821,0.082,-0.372,negative,negative
+R003,2025-08-31T19:57:09Z,5.0,"I rented in Sibiu.
+100% satisfactory experience 👌
+I recommend!! As for us, we will definitely repeat.",0.0,0.474,0.526,0.9248,positive,positive
+R004,2025-08-31T19:35:03Z,5.0,"Top-notch company. Very friendly staff, everything quick and easy.
+
+We'll definitely book here again.",0.0,0.547,0.453,0.8439,positive,positive
+R005,2025-08-31T10:49:17Z,5.0,"sbz-210782620924.super ok car, the services also exceeded expectations!",0.0,0.737,0.263,0.3595,positive,positive
+R006,2025-08-31T09:01:05Z,5.0,SBZ-2038856021051 I was very satisfied. Great service,0.0,0.401,0.599,0.8162,positive,positive
+R007,2023-04-10T13:12:03Z,5.0,"When we come back we will use klasswagen again!
+Friendly and helpful staff
+Sbz122211232262",0.0,0.656,0.344,0.7424,positive,positive
+R008,2024-06-01T10:53:07Z,5.0,"SBZ-1639933436013 great
+I've been a loyal KlassWagen customer for several years and have been completely satisfied every time. The cars are always clean, well-maintained, and in perfect condition. I especially appreciate the fast and reliable transfers to and from the airport – they work seamlessly every time. That's exactly why I remain loyal to KlassWagen and can only recommend the company!",0.0,0.674,0.326,0.9766,positive,positive
+R009,2025-08-28T04:50:31Z,2.0,"I've rented from Klass Wagen in other cities without any problems, but this time it was a bad experience.
+
+- They weren't waiting for us at the airport, and we had to wait 20 minutes, even having to call them (in Cluj Napoca, they always waited for us and even called to check we had landed safely).
+- They gave us the car with an empty tank, and I had to find a gas station immediately. And then, when I returned it, try to leave it as empty as they gave it to me and not have it stall in the middle of the road...
+- The brakes were noisy when braking.
+- On the fourth day, a high beam went out.
+- A week later, the low tire pressure warning light came on.
+
+In short, the vehicle lacked maintenance, and the Sibiu staff were unprofessional when they returned a car without gas.",0.146,0.809,0.045,-0.9492,negative,negative
+R010,2025-08-27T21:11:57Z,5.0,"the best
+I recommend with confidence",0.0,0.231,0.769,0.875,positive,positive
+R011,2025-08-24T12:45:11Z,5.0,"sbz-2050155958866 satisfied, everything went well!",0.0,0.366,0.634,0.636,positive,positive
+R012,2023-03-11T04:35:56Z,5.0,"Great. Thanks a lot.
+SBZ-206716464546145",0.0,0.3,0.7,0.7906,positive,positive
+R013,2025-06-28T16:48:13Z,5.0,"sbz-20601327381294
+It was ok. no problems. had a good vacation with a quality car",0.0,0.699,0.301,0.6319,positive,positive
+R014,2025-08-16T07:25:09Z,5.0,"I reserved my rental car through Booking and also purchased insurance through them. Picking up the car from the rental company was quick and easy; the car was clean, well-maintained, and new. The staff was friendly and helpful and took the time to explain all the important information.
+
+Important for future customers: The company offers its own insurance on-site. If you don't purchase this (e.g., because you're already insured through Booking), a deposit of approximately €2,600 will be blocked on your Visa or Mastercard. It's important to be aware of this in advance and plan for it.
+
+Apart from that, I was very satisfied with the service – the prices are fair, the process is transparent, and the cars are reliable. I can definitely recommend the company and will rent from them again if necessary.",0.014,0.806,0.181,0.9701,positive,positive
+R015,2025-08-14T14:27:41Z,5.0,"Highly recommended!
+However, you should book your car directly with Klass Wagen and not through a third-party provider. Also, only with the ""Carefree & Fast"" option – this saves you the high deposit and avoids being forced to take out additional insurance on-site.
+
+I've read some negative reviews – the problem is often that bookings are made through third-party providers like Check24 or Billiger-Mietwagen. There, the rental car companies have to set extremely low prices to even get booked and then try to recoup the price on-site through additional insurance.
+If you book directly with Klass Wagen, you usually pay only slightly more with the ""Carefree & Fast"" option than through a third-party provider – thus saving you hassle and additional costs.
+
+We were picked up on time at Sibiu Airport and taken to the location in Cristian in about 5 minutes. Everything went smoothly on-site: data was recorded, a second driver was booked – it took about 10 minutes. The car was practically new and in very good condition.
+
+The return was just as quick and straightforward. Thanks to the ""Fast & Worry-Free"" option, Klass Wagen didn't perform a detailed inspection of the car – they simply checked to see if the tank was full.
+
+The prices are fair, but fluctuate considerably depending on when you book. In my experience, it's best to book about four weeks before departure, as you'll usually get the best price that way.
+
+Highly recommended – but only with the ""Fast & Worry-Free"" option!",0.038,0.86,0.102,0.9596,positive,positive
+R016,2025-08-13T15:33:14Z,4.0,"Everything went well. We were picked up at the University of Applied Sciences in Sibiu. The car was practically new.
+Rental was quick. Returning it took a little longer because of the thorough inspection. We paid the deposit with a credit card.
+We will use Klass Wagen again when we're there.",0.0,0.912,0.088,0.5719,positive,positive
+R017,2025-08-13T14:09:16Z,5.0,"sbz-208512254250654 everything went well, as always, I recommend!",0.0,0.551,0.449,0.5983,positive,positive
+R018,2025-08-13T13:15:35Z,1.0,"I booked a vehicle from Klaass Wagen in Sibiu via Check24. Upon pickup, I was informed that my credit card was ""not working."" This was completely incomprehensible to me, as I had previously paid for something with my credit card. I received written confirmation from my bank stating that no payment requests had been received from this car rental company that day.
+
+Nevertheless, the station insisted that I purchase expensive additional insurance on-site in order to even get the vehicle. Ironically, I was then able to pay for this additional insurance with my debit card without any problems – which makes the alleged credit card decline even more questionable.
+
+To me, this seems like a questionable business practice designed to impose additional costs on customers. Very disappointing and definitely not recommended.
+
+!!!! Never again with this rental car company !!!!",0.105,0.797,0.097,0.4787,positive,negative
+R019,2025-08-01T20:38:22Z,1.0,"I can only confirm the negative reviews.
+I also booked through Check24, and upon pick-up, they tried for minutes to forcefully sell me additional fully comprehensive insurance. The Check24 insurance and the insurance on my credit card supposedly wouldn't cover it. They also try to scare you with the amount of the deposit and the high costs.
+The contract is only presented to you for signature on a small smartphone (no iPad or similar), so it's almost impossible to read through it.
+Upon return, I was charged a €20 cleaning fee because the car had light splashes from the rain-soaked road. Since I had documented every single minor damage, my deposit was refunded.
+Their business model, however, is clearly to sell expensive insurance, allowing customers to overlook damage upon pick-up, which can then be billed later.
+The car itself, however, was in good condition.
+I will definitely never book with Klass again and can only warn against the company.",0.093,0.833,0.074,-0.5118,negative,negative
+R020,2025-08-01T13:22:09Z,1.0,Rip-off! Very unfriendly employees exert massive pressure to take out far too expensive insurance policies and threaten with exorbitant costs.,0.317,0.683,0.0,-0.7836,negative,negative
+R021,2025-07-27T10:59:50Z,1.0,"The car was rented through check24 with full insurance. Nevertheless, they pressured you to purchase outrageously expensive insurance on-site. If you don't, they practically announce subsequent ""damage""...
+After 6 weeks, a photo with no EXIF of an alleged tiny scratch in a plastic part was sent. My credit card was charged €450...
+Reading the other reviews, this seems to be part of their business model.
+Absolutely not recommended!",0.175,0.792,0.034,-0.8344,negative,negative
+R022,2025-07-24T06:14:45Z,5.0,"The best place to rent a car in Sibiu! At the airport they'll tell you they're cheating, but they're not.",0.099,0.776,0.125,0.1511,positive,positive
+R023,2025-07-22T13:05:29Z,5.0,"SBZ-206213115953554
+I highly recommend, everything was perfect, thanks to the entire KlassWagen Sibiu team.",0.0,0.539,0.461,0.8553,positive,positive
+R024,2025-07-15T13:42:48Z,5.0,"The condition of the car is acceptable, clean.
+The child seat is in excellent condition (at a fair price.)
+Communication is good.
+I highly recommend it.",0.0,0.545,0.455,0.9402,positive,positive
+R025,2025-07-04T12:10:08Z,5.0,Everything went smoothly!!! Bravo!!!,0.0,1.0,0.0,0.0,neutral,positive
+R026,2025-07-03T11:00:08Z,1.0,"STAY AWAY from this provider. We made a booking through Check 24, which included all insurance. Once we got there, we were repeatedly told that we should take out additional insurance, as the car doesn't belong to Check 24 and their insurance isn't relevant in the event of damage. We were told in no uncertain terms that if there was even a minor scratch on the car, the entire €3,000 deposit would be frozen, and it could take a very long time before we MAYBE get a partial refund. The car should also be washed and vacuumed upon return; I've never had that before, as otherwise the deposit would be kept. The provider scared us until we ""unfortunately"" took out additional insurance for €200, which is more than the fee for the car itself. A couple sat next to us in the office who had the same experience. They're playing on customers' fears. We were also told that without insurance, we would be obligated to call the police even for the smallest scratch, as we had no right to repairs without police documentation...all a lot of blah blah. If I hadn't been there with my family, I would have gotten up and left. Unfortunately, we were instructed to do so, as the office is in the middle of nowhere and not directly at the airport...UNFORTUNATELY. It's better to spend a bit more here and not choose the cheapest rate. NEVER USE A CLASS CAR AGAIN. You guys are the WORST!",0.089,0.887,0.025,-0.9454,negative,negative
+R027,2025-07-02T10:45:36Z,5.0,"Sbz-205519253771050
+SERVICE Excellent and the car was very good. Everything was as expected. Rexomand",0.0,0.635,0.365,0.7841,positive,positive
+R028,2025-07-01T21:25:19Z,5.0,Very satisfied with the service provided and the quality of the vehicle.,0.0,0.781,0.219,0.4754,positive,positive
+R029,2019-12-14T14:21:43Z,5.0,"Neagoe Marian-Liviu Sibiu
+I am very satisfied with your services and your experience. Thank you very much Sibiu.",0.0,0.741,0.259,0.6801,positive,positive
+R030,2025-04-23T13:08:17Z,1.0,"ABSOLUTELY UNREPUTABLE COMPANY. FOCUSED ON RIP-OFFS AND CUSTOMER DECEPTION.
+The booked category: None of the vehicles listed in the Check24 offer are available from this rental company.
+A VW T-Cross is ""sold"" as an upper mid-size vehicle.
+No two-person inspection is required. The employee doesn't consider it necessary to conduct a handover. The customer has to inspect and document the vehicle for all possible damage, both inside and out, in a poorly lit hall.
+The vehicle must be returned clean inside and out, and then driven through a completely muddy yard upon return.
+Upon return, the two-person inspection was again refused. The employee, who was now searching with a ""magnifying glass,"" rudely ordered me to wait in a corner until he was finished.
+Then the damage appeared. A few streaks on one rim (not a dent, no curb damage, no scratch), but streaks from the car wash's wheel brush. Photo attached. The entire deposit was retained. Then, instead of 500 euros, 522 euros was debited.
+Because I refused to sign for the damage, the contractually agreed-upon transfer to the airport was denied. While waiting for a taxi, the transfer minibus sped past us through a puddle, and the driver couldn't stop laughing.
+The first aid kit had expired in June 2019, and in an emergency, it was LIFE-threatening.
+Unfortunately, Klass Wagen didn't deem it necessary to respond to my emails and completely ignored my request for a statement.
+If I had taken out the additional insurance on site—which I declined—no damage would have been found. Before returning the car, the employee had already warned me upon pick-up that it would be unpleasant (unless I paid another 236 euros).
+NEVER AGAIN.",0.151,0.814,0.036,-0.9886,negative,negative
+R031,2025-06-29T11:39:29Z,5.0,"For more than 10 years I have been renting cars from the company, even twice a year (In Sibiu SBZ-20151863860744) every time I am surprised by the kindness, experience, sympathy, the whole team is extraordinary, I have no words, I am very satisfied. Thank you Klass Wagen",0.039,0.726,0.235,0.8771,positive,positive
+R032,2025-06-28T22:00:18Z,5.0,I went directly to the rental company in Cristian. Both times I had the pleasure of meeting friendly and professional employees. The car was in very good condition. Next time I will come back to this company if I need a rental car.,0.0,0.799,0.201,0.8777,positive,positive
+R033,2022-09-01T18:27:18Z,5.0,"Everything goes smoothly, perfect service!",0.0,0.501,0.499,0.6114,positive,positive
+R034,2025-06-28T17:34:39Z,5.0,"We've been renting cars from Klass Wagen in Sibiu and Timisoara for years. So far, we've had nothing but positive experiences. We would continue to rent our cars from Klass Wagen.",0.115,0.885,0.0,-0.5975,negative,positive
+R035,2025-06-27T10:17:06Z,5.0,"sbz-19941435459867
+everything very good. Very positive",0.0,0.352,0.648,0.81,positive,positive
+R036,2025-06-27T09:59:51Z,5.0,"sbz-2046623710860
+Everything was perfect. quality services at fair prices. I recommend",0.0,0.485,0.515,0.8176,positive,positive
+R037,2025-06-27T09:35:40Z,5.0,"sbz-20141621353556
+Everything went well, easy, and fast.",0.0,0.5,0.5,0.6124,positive,positive
+R038,2025-06-26T06:57:44Z,4.0,"When booking through CHECK24, a credit card is required. Debit cards are not accepted. A non-working credit card can be expensive. Otherwise, the service and cars are very good. SBZ-20469222128475",0.05,0.718,0.232,0.7635,positive,positive
+R039,2025-06-20T12:42:29Z,5.0,Sbz-20221250192722 very satisfied!,0.0,0.371,0.629,0.5244,positive,positive
+R040,2025-06-18T10:25:28Z,5.0,"SBZ-20429511591821
+Excellent",0.0,0.213,0.787,0.5719,positive,positive
+R041,2025-06-17T13:05:16Z,5.0,"Sbz-19858394150076
+We are very happy with the car we received and the service. Very friendly and helpful staff",0.0,0.587,0.413,0.8898,positive,positive
+R042,2025-06-17T11:09:29Z,1.0,"One star is way too many, but there's no other way.
+I rented a car and wanted to pick it up a little later.
+I didn't get the vehicle; it was rented to someone else, and I still had to pay for the whole week.
+Avoid these scammers. BE CAREFUL! Never again.",0.128,0.821,0.051,-0.5412,negative,negative
+R043,2025-06-16T09:02:59Z,5.0,sbz-199415351791867 excellent service and number 1 car,0.0,0.5,0.5,0.6124,positive,positive
+R044,2025-06-14T08:49:59Z,5.0,"Very happy with the service received this year.
+I want to mention that when I received the car, the two guys were a 10 and I saw a big improvement this year in the quality of the cars available and of course the one I rented.
+sbz-1949132612531",0.0,0.841,0.159,0.807,positive,positive
+R045,2025-06-13T13:10:24Z,5.0,"SBZ-2025771650372
+Thank you for your services",0.0,0.667,0.333,0.3612,positive,positive
+R046,2025-06-11T16:28:03Z,5.0,"SBZ-20346472480910
+
+A smooth and pleasant experience, the car is equipped with everything it needs",0.0,0.798,0.202,0.5106,positive,positive
+R047,2025-06-11T08:09:15Z,1.0,"A place of deception! Unfortunately, only pure disappointment. Once again, I realized why I left the country.",0.388,0.612,0.0,-0.8356,negative,negative
+R048,2025-06-10T07:00:44Z,5.0,sbz-202815253626926 maximum seriousness. The whole process was very fast and I received a brand new car. thank you,0.061,0.812,0.127,0.3182,positive,positive
+R049,2025-06-04T13:39:52Z,5.0,"SBZ-202613363174555 Super happy with the ""spot on"" service!",0.0,0.432,0.568,0.8356,positive,positive
+R050,2025-06-04T11:03:39Z,5.0,Sbz-2020828713961 satisfied,0.0,0.263,0.737,0.4215,positive,positive
+R051,2025-06-04T07:20:43Z,5.0,SBZ-19527461769127. Everything was great. The car worked perfectly.,0.0,0.42,0.58,0.8519,positive,positive
+R052,2025-06-04T07:20:41Z,5.0,"SBZ-19527461769127
+We were very pleased with the car and the staff",0.0,0.758,0.242,0.4927,positive,positive
+R053,2025-06-02T12:50:14Z,5.0,"SBZ-202612323571952
+I RECOMMEND WITH CONFIDENCE I HIRE SOMETHING CHEAPER AND I RECEIVED SOMETHING MUCH BETTER EXTRAORDINARY DON'T HESITATE WITHOUT PROBLEMS ON YOUR HEAD :KLASS WAGEN",0.06,0.616,0.324,0.8217,positive,positive
+R054,2025-05-29T08:45:50Z,5.0,"Very good service.
+Easy to hire.
+Good cars",0.0,0.351,0.649,0.8503,positive,positive
+R055,2025-05-25T13:24:48Z,5.0,"Sbz-200421049042
+The car was super okay, one of the most reliable I've had so far, the staff is very polite and prompt in picking up from the airport and transporting to",0.0,0.833,0.167,0.7003,positive,positive
+R056,2025-05-23T06:38:40Z,5.0,"sbz-20059101092671
+Excellent experience!",0.0,0.334,0.666,0.6114,positive,positive
+R057,2025-05-23T05:43:41Z,5.0,"Everything very good, very kind and very helpful
+
+SBZ-20186436926",0.0,0.369,0.631,0.8818,positive,positive
+R058,2025-05-20T14:52:01Z,1.0,"Attention to avoid absolutely if you do not take out comprehensive insurance on your return you will find the unpleasant surprise of specious disputes even though I made videos they will find invisible micro signs to withhold the deposit. Also ask for the damage assessment paper before picking up the car which in my case they did not give.
+Of course I will use my lawyer for any disputes charged. Last but not least the rudeness of the employee representing the company she works for.",0.127,0.828,0.046,-0.5275,negative,negative
+R059,2025-05-19T09:35:13Z,5.0,Sbz-197119355349268 very satisfied,0.0,0.393,0.607,0.4754,positive,positive
+R060,2025-05-19T07:07:33Z,5.0,"My experience with Klass Wagen was very positive. Capable, friendly, and service-oriented. Simply fantastic! I highly recommend Klass Wagen.
+19881817143850",0.0,0.47,0.53,0.9511,positive,positive
+R061,2025-04-04T06:43:28Z,5.0,"Sbz-2009738305944, everything was fine.",0.0,0.625,0.375,0.2023,positive,positive
+R062,2025-05-14T11:56:18Z,5.0,Very friendly and efficient,0.0,0.234,0.766,0.762,positive,positive
+R063,2025-05-09T12:32:14Z,5.0,"Sbz-19898153032620
+Very good service every time. I recommend!",0.0,0.501,0.499,0.7171,positive,positive
+R064,2025-05-08T07:41:37Z,5.0,"Sbz-1992825267471
+The service and the car met all expectations. Even more",0.0,1.0,0.0,0.0,neutral,positive
+R065,2025-05-07T12:53:05Z,5.0,"Sbz-199120323069819
+Great job guys from Sibiu I recommend 100% to 100% very fast and without problems 🙏🏻😘",0.0,0.643,0.357,0.8924,positive,positive
+R066,2025-04-30T13:29:45Z,5.0,"SBZ-19410545013719
+.   Everything was excellent, new and quality car. Understanding people. Esteem and respect for all the employees at Cristian Sibiu",0.0,0.736,0.264,0.7783,positive,positive
+R067,2025-04-28T13:25:50Z,5.0,"SBZ-198422422747461
+Quality and clean car as always. Thank you",0.0,0.574,0.426,0.6369,positive,positive
+R068,2025-04-28T13:01:46Z,5.0,"Sbz-19912033766618, a serious company with very well-trained staff that offers 5-star services. I recommend with confidence. Quality-price ratio 10/10",0.056,0.693,0.251,0.6705,positive,positive
+R069,2025-04-15T16:10:45Z,5.0,"Already on the second rental I am satisfied, very kind and welcoming staff, new and good cars. SBZ-19796415773530",0.0,0.527,0.473,0.911,positive,positive
+R070,2025-04-15T16:06:14Z,5.0,"The car is ok, everything went well. SBZ-19796415773530",0.0,0.769,0.231,0.2732,positive,positive
+R071,2025-04-15T15:22:04Z,5.0,"A very pleasant experience regarding the entire rental process.
+Very kind and pleasant staff.
+I recommend with confidence.
+SBZ-198195562229",0.0,0.457,0.543,0.9489,positive,positive
+R072,2025-04-15T12:59:58Z,5.0,"Quick pickup, satisfied, recommend!
+SBZ-197517531881976",0.0,0.349,0.651,0.68,positive,positive
+R073,2025-04-11T06:46:42Z,5.0,"Sbz-197011382772281
+New cars and very friendly staff. Simple and fast process. I recommend!",0.0,0.636,0.364,0.7419,positive,positive
+R074,2025-03-30T02:50:05Z,5.0,"Everything was perfect as always.
+nice car and friendly staff",0.0,0.419,0.581,0.8658,positive,positive
+R075,2023-06-11T08:25:22Z,5.0,I have been renting from you for 7 years and I am very satisfied. You are always very helpful. I am still happy to hope for at least another 7 years. thank you,0.0,0.647,0.353,0.9359,positive,positive
+R076,2025-03-29T14:43:26Z,5.0,"Sbz-196211135948820
+It was great. Fast and professional. I recommend!",0.0,0.504,0.496,0.784,positive,positive
+R077,2024-08-02T12:21:24Z,5.0,sbz-188316201780582 Good services. Thank you for your cooperation. I will be back with pleasure.,0.0,0.547,0.453,0.8442,positive,positive
+R078,2025-03-29T10:02:15Z,5.0,"Sbz-1960938397994
+I am satisfied with everything, it was on time good car without problems. It was all resolved in no time! I look forward to next time!",0.064,0.639,0.297,0.793,positive,positive
+R079,2025-03-29T09:06:54Z,5.0,"sbz-1961103264395
+everything went quickly. the car was new and very good. very welcoming staff. we are very satisfied and recommend further",0.0,0.576,0.424,0.9101,positive,positive
+R080,2025-03-29T07:48:14Z,5.0,"Sbz-195321375467897
+They are very helpful and take care of everything without any problems. I can only recommend them",0.0,0.559,0.441,0.8765,positive,positive
+R081,2021-01-07T14:34:52Z,5.0,"sbz-1952352150268
+Very good car, easy to drive. High quality services",0.0,0.557,0.443,0.7474,positive,positive
+R082,2025-03-20T14:54:00Z,5.0,"Super serious and everything was very smooth. I will continue to use it.
+Booking ID: SBZ-194917523955449",0.068,0.729,0.203,0.5574,positive,positive
+R083,2025-03-18T14:50:31Z,5.0,"Sbz-19520281939872
+The car was very good. I recommend!",0.0,0.49,0.51,0.739,positive,positive
+R084,2025-03-18T08:22:31Z,5.0,"Sbz-19412256348393
+Everything perfect. Very good service and new car. Thank you",0.0,0.46,0.54,0.8553,positive,positive
+R085,2025-03-17T12:03:12Z,5.0,"Sbz-1941201846816
+Everything was as expected. Excellent car. I also received the requested child seat.",0.0,0.778,0.222,0.5719,positive,positive
+R086,2025-03-17T08:55:13Z,5.0,"SBZ-194312431362294
+Rapid. Detailed explanations and friendly and helpful staff in every situation",0.0,0.625,0.375,0.7184,positive,positive
+R087,2025-03-14T05:45:15Z,1.0,I didn't receive the stopped money 50 euros. Very disappointed!,0.276,0.599,0.125,-0.4623,negative,negative
+R088,2025-03-12T10:09:09Z,2.0,"We reserved a car, we were given another.
+We took out insurance through wizz air, it was explained to us more briefly that it is equal to 0.
+This is the second time we rent cars from them, last year the costs were ok.
+This year we were asked for €235 car insurance for 5 days, and €252 was withdrawn from our account.
+The employees behaved exemplary, in the way of conversation, but I felt ""stolen"" Exaggerated insurance prices, if you look at the website, the cars have ok prices, when you get to the office, the problem is, you are met with colossal prices for the so-called insurances.",0.081,0.896,0.024,-0.7684,negative,negative
+R089,2025-03-09T09:10:41Z,5.0,"An excellent experience! The services provided by this car rental company were impeccable, from the quick and easy booking process to the quality and cleanliness of the car. The staff was very friendly and professional, and the car was in perfect condition. I highly recommend them for their seriousness and professionalism!",0.019,0.71,0.271,0.9514,positive,positive
+R090,2025-02-28T12:37:55Z,5.0,I'm always happy to rent a car from you!!,0.0,0.651,0.349,0.6467,positive,positive
+R091,2025-02-20T08:21:59Z,5.0,"Sbz-1927744416850
+Very satisfied. I recommend!",0.0,0.328,0.672,0.731,positive,positive
+R092,2025-02-17T03:52:26Z,5.0,"Very satisfied
+SBZ-189713572676016",0.0,0.393,0.607,0.4754,positive,positive
+R093,2025-02-14T14:31:38Z,5.0,"Car ok, friendly staff and repudiated at pick up. Sbz- 191818472754362",0.0,0.758,0.242,0.4939,positive,positive
+R094,2025-02-11T19:23:03Z,5.0,"Easy to find the address, easy to return the car. Friendly, open and professional. Thank you",0.0,0.511,0.489,0.8885,positive,positive
+R095,2025-01-30T03:52:40Z,5.0,The staff was always courteous. The value for money proved to be excellent. The vehicle was in perfect condition. The airport pickup and drop-off went smoothly and as agreed.,0.0,0.612,0.388,0.9349,positive,positive
+R096,2025-01-25T17:56:08Z,1.0,"WARNING: RIP-OFF!!!
+We had booked a rental car for a week through CHECK24 at a reasonable price, including all insurance with no deductible. When we picked up the rental car, they rather brazenly tried to sell us insurance that was about 10 times the cost of the one-week rental. When we pointed out that the insurance was included in our rental price, they condescendingly explained to us that this insurance was with CHECK24 and not with Klaas Wagen and was therefore invalid. We had two options for getting the booked rental car. 1. We pay the overpriced insurance.
+2. We waive the insurance and pay a deposit of €2,000. If we choose option 2, the rental car must be returned completely clean inside and out and without damage. If this is not the case, €700 of the deposit will be retained for every crumb and even the smallest scratch.
+We then decided on the spot not to take the rental car.",0.053,0.907,0.04,-0.3156,negative,negative
+R097,2024-02-03T14:14:39Z,5.0,"Otp-15405161046461
+HIGHEST QUALITY SERVICES.",0.0,1.0,0.0,0.0,neutral,positive
+R098,2025-01-03T07:43:50Z,5.0,"The handover was quick and easy; the staff responded to our requests and explained everything clearly.
+SBZ-18701945172988",0.0,0.728,0.272,0.6808,positive,positive
+R099,2025-01-02T08:18:20Z,5.0,"Sbz-1869221049677
+Everything went smoothly from pick up to drop off. I recommend",0.144,0.685,0.171,0.1027,positive,positive
+R100,2024-12-28T18:31:48Z,5.0,"Seriousness and promptness!
+Helpful staff and an impeccable car park!
+Reservations made at the agency in Sibiu.",0.061,0.766,0.173,0.4912,positive,positive
+R101,2023-12-02T17:00:05Z,5.0,"Ok new car, everything went well. I recommend! SBZ-185512302660835.",0.0,0.458,0.542,0.7263,positive,positive
+R102,2023-05-02T14:03:11Z,5.0,"SBZ-12459432291
+
+I highly recommend! Everything was superlative. Thank you very much! I will definitely come back",0.0,0.602,0.398,0.8214,positive,positive
+R103,2023-11-02T13:27:00Z,5.0,"Very nice and very professional people, new and very good cars, I recommend with confidence!!
+SBZ140282215936",0.0,0.486,0.514,0.913,positive,positive
+R104,2024-12-18T08:53:49Z,5.0,Everything was perfect. It's our trusted rental car company. It's always a pleasure renting there. SBZ184918174157194,0.0,0.553,0.447,0.8885,positive,positive
+R105,2024-12-08T08:19:23Z,5.0,"Sbz-1852913253553 very satisfied with the service, staff, car, a pleasant experience!",0.0,0.574,0.426,0.7707,positive,positive
+R106,2024-12-06T14:40:43Z,5.0,"Sbz-179210532757674
+
+Very pleasant experience, I highly recommend!",0.0,0.428,0.572,0.7703,positive,positive
+R107,2024-11-26T08:39:21Z,5.0,SBZ-1806721566197 total worked flawlessly,0.0,0.591,0.409,0.2682,positive,positive
+R108,2024-11-24T09:09:50Z,5.0,Sbz-1828994039737 I recommend,0.0,0.444,0.556,0.3612,positive,positive
+R109,2024-11-19T14:37:08Z,5.0,"Quick, easy, very professional and fair! recommend
+SBZ18321439212494",0.0,0.377,0.623,0.805,positive,positive
+R110,2024-11-19T13:11:39Z,5.0,"Quality and professionalism, the car was great. Friendly staff. Sbz-183113253077156",0.0,0.523,0.477,0.8074,positive,positive
+R111,2024-11-09T08:24:59Z,5.0,"Perfect, easy to pick up, easy to return. Service great, gladly again!
+SBZ-18217304218429",0.0,0.329,0.671,0.9459,positive,positive
+R112,2024-11-02T13:35:49Z,5.0,SBZ-17808305262997 Everything ok,0.0,0.476,0.524,0.296,positive,positive
+R113,2024-10-29T17:37:33Z,5.0,Very professional. Book a car easily and quickly. recommend,0.0,0.588,0.412,0.5994,positive,positive
+R114,2019-10-21T21:26:35Z,5.0,"Sbz-177621393711189
+I recommend!",0.0,0.417,0.583,0.4199,positive,positive
+R115,2024-10-28T11:50:32Z,5.0,"The process was very easy and everything worked well.
+SBZ-178519521146897",0.0,0.602,0.398,0.6478,positive,positive
+R116,2024-10-28T06:27:01Z,5.0,Super team deserves all my praise and those who call on them. They are super cool,0.0,0.467,0.533,0.9287,positive,positive
+R117,2024-10-27T11:50:05Z,5.0,Very professional and quick processing. Good relatively new vehicles 1-2 years old.,0.0,0.791,0.209,0.4404,positive,positive
+R118,2024-10-25T12:19:55Z,5.0,"Sbz-177613512266230
+Very satisfied with the car and the process. Very trained employees. Recommended!",0.0,0.669,0.331,0.665,positive,positive
+R119,2024-10-22T13:13:28Z,5.0,"Sbz-18001114154455
+Very satisfied with the services provided. Very friendly and helpful staff. Excellent car. I had a very nice time.",0.0,0.477,0.523,0.9472,positive,positive
+R120,2024-10-22T04:19:34Z,1.0,"The service has deteriorated a lot. We had an unfriendly employee. We had made a reservation through Booking and because we wanted to hand over the car in the morning, we didn't have to pay an additional €30. He checked the car for 15 minutes and found damage (of course he didn't find anything) and the drive to the airport was impossible and drove into every hole. We didn't get our reserved car but a Dacia.
+We will definitely no longer reserve a car at Klasswagen, even though we have reserved a car here very often.",0.064,0.87,0.066,0.0382,neutral,negative
+R121,2024-10-19T13:16:56Z,5.0,Sbz-18011225351724 very satisfied!,0.0,0.371,0.629,0.5244,positive,positive
+R122,2024-10-16T13:44:45Z,5.0,"The car is ok, very economical, friendly and helpful staff. SBZ-17879275966083",0.0,0.589,0.411,0.7414,positive,positive
+R123,2024-10-10T07:27:49Z,5.0,"Sbz-17857175265912
+Super! Very good and fast.",0.0,0.351,0.649,0.8118,positive,positive
+R124,2024-10-08T12:37:19Z,5.0,"SBZ-173711473560471
+We highly recommend KW. It's easy to handle, the people are friendly, and everything has gone smoothly so far. We'd be happy to use it again! :)",0.0,0.591,0.409,0.9421,positive,positive
+R125,2024-10-07T18:49:41Z,4.0,"Good services, good cars, poor customer interaction or at least perfectable",0.183,0.473,0.343,0.4019,positive,positive
+R126,2024-10-07T13:18:14Z,5.0,"SBZ-178112461888543
+
+Quality services, friendly and helpful staff.
+
+I recommend with all confidence!",0.0,0.398,0.602,0.902,positive,positive
+R127,2024-10-01T14:26:19Z,5.0,"Sbz-178414194947267
+Very satisfied with the services provided! I recommend with confidence!",0.0,0.458,0.542,0.8583,positive,positive
+R128,2024-10-01T08:30:28Z,5.0,"Sbz-1759838916513
+Excellent service. Highly recommended!",0.0,0.33,0.67,0.7257,positive,positive
+R129,2024-10-01T08:17:43Z,5.0,"SBZ-17559411132971
+I have been renting for a long time and I am very satisfied",0.0,0.808,0.192,0.4754,positive,positive
+R130,2024-09-24T12:07:44Z,5.0,"Very good services, I recommend insurance for peace of mind.
+Sbz-1745191529430",0.0,0.465,0.535,0.8479,positive,positive
+R131,2024-09-21T13:47:02Z,5.0,"I couldn't have asked for more from a car rental company! Timo made sure that the whole process was as quick and stress-free as possible. We appreciate the friendliness and professionalism he showed!
+
+I couldn't ask for a better rental car service. Timo made the entire process seem quick and stress free. We greatly appreciate his friendliness and professionalism. SBZ-17648205996137",0.037,0.686,0.277,0.9534,positive,positive
+R132,2019-03-04T12:02:02Z,5.0,A team of young people with a lot of interest in helping customers. I will gladly return to them whenever I come to the country.,0.0,0.743,0.257,0.765,positive,positive
+R133,2024-09-11T10:13:20Z,5.0,"Ok car, friendly staff! SBZ-1765957693",0.0,0.345,0.655,0.69,positive,positive
+R134,2024-09-08T16:51:16Z,5.0,"Sbz-175811453014776. Everything is ok, I recommend it.",0.0,0.706,0.294,0.3612,positive,positive
+R135,2024-09-07T12:56:44Z,5.0,"Very good service, excellent prices and impeccable cars. This is my second year renting and I will rent in the future.
+
+SBZ1729835481851",0.0,0.736,0.264,0.7996,positive,positive
+R136,2024-09-04T12:12:09Z,5.0,"Very good cars. Friendly staff. Highly recommend.
+SBZ17579461224371",0.0,0.346,0.654,0.8573,positive,positive
+R137,2024-09-03T11:32:28Z,5.0,I had SBZ-1729103424725. Service and car 10/10!!,0.0,1.0,0.0,0.0,neutral,positive
+R138,2024-09-03T07:21:13Z,5.0,"SBZ-17558174399565
+Fast service, friendly, uncomplicated.",0.0,0.556,0.444,0.4939,positive,positive
+R139,2024-09-02T16:54:50Z,1.0,"Beware of rip-offs!!!!!
+The employee pressures you into taking out overpriced insurance.
+Otherwise, you risk very high costs even for the smallest damage.
+The car must be cleaned inside and out upon return.
+I've rented several vehicles around the world, but this has never happened to me before.
+I've never been treated so condescendingly.
+Actually, the customer is ""king,"" but here it was completely the other way around. They live off our money, not the other way around.
+They won't get another cent from me.
+Never again!!!!!!!!",0.071,0.929,0.0,-0.6671,negative,negative
+R140,2024-09-02T12:23:18Z,5.0,"Great team.
+Sbz-175118485874110",0.0,0.328,0.672,0.6249,positive,positive
+R141,2024-08-31T10:05:57Z,5.0,"A beautiful experience
+
+I was really pleasantly surprised by the professionalism of the guys from Sibiu, we will definitely come back
+
+SBZ-16731944562282
+Livia Lerche",0.0,0.622,0.378,0.9036,positive,positive
+R142,2024-08-29T16:15:26Z,5.0,"I've been renting cars from them for many years. Always willing to help, very friendly staff. I recommend them.",0.0,0.648,0.352,0.8268,positive,positive
+R143,2024-08-29T14:47:46Z,5.0,"Top car rental👍
+On time & clean
+
+Gladly again!",0.0,0.527,0.473,0.7345,positive,positive
+R144,2024-08-29T14:32:31Z,5.0,"Easy online booking.
+Prompt pickup on site via airport shuttle. Approximately 10 minutes drive to the depot.
+Additional option to choose the vehicle upon pickup. The bureaucracy was handled quickly. The same applies to return. Unusual: The vehicle must be driven through a car wash before return. This must be taken into account both when determining the price and when scheduling.
+Overall, the price-performance ratio is good.
+We'll be back.",0.0,0.921,0.079,0.7003,positive,positive
+R145,2024-08-29T14:26:31Z,5.0,Super ok services. Everything went smoothly. Very good and new cars. Very kind staff. Code SBZ17369294765867,0.0,0.48,0.52,0.9183,positive,positive
+R146,2024-08-29T12:08:23Z,5.0,"I would definitely recommend it to everyone. I received the vehicle perfectly and delivered it that way. The people were absolutely attentive and friendly. They made no excuses or any problems. I traveled around and delivered it very comfortably, as if I were in my own country...
+sbz-17409223693620",0.079,0.663,0.258,0.9013,positive,positive
+R147,2024-08-27T13:06:46Z,5.0,"Car ok. Sbz 1748946587287
+
+Prompt, peo-active, fast and efficient.
+
+Fleet of new and well maintained cars.
+
+Recommend!",0.0,0.645,0.355,0.7712,positive,positive
+R148,2024-08-27T11:35:27Z,5.0,"I have rented with KLASSWAGEN several times both in Romania and Portugal and every time I am very satisfied with their service and attention to customers.
+This year we had problems with the flight and they were great.
+They managed to find us a car at 1 am and in a different city than the one we booked.
+Thank you KLASSWAGEN
+And thank you Gabriela from the KLASSWAGEN agency in SIBIU who managed to make us forget about the problems we had with the flight.
+I recommend 👍👍👍",0.068,0.794,0.137,0.8122,positive,positive
+R149,2024-08-26T11:54:24Z,5.0,"Deeply grateful for the promptness and safety provided by the staff.
+I recommend with all confidence
+Sbz-17291318302573",0.0,0.522,0.478,0.8977,positive,positive
+R150,2024-08-26T01:47:27Z,5.0,Sbz-16961453519786 great!,0.0,0.185,0.815,0.6588,positive,positive
+R151,2024-08-25T12:56:52Z,5.0,"Sbz-174515202421631
+Totally OK",0.0,0.383,0.617,0.4983,positive,positive
+R152,2024-08-25T09:04:27Z,5.0,"Otp-174315582550338
+Everything was fine, prompt and professional, flexible. The delivery was simple, no hidden costs.",0.123,0.67,0.207,0.128,positive,positive
+R153,2024-08-23T07:57:15Z,5.0,"Thank you very much,
+I recommend with confidence
+SBZ-170919595490857",0.0,0.412,0.588,0.8207,positive,positive
+R154,2024-08-23T07:40:48Z,5.0,"Excellent service and perfect car.
+SBZ-16811845714384",0.0,0.351,0.649,0.8126,positive,positive
+R155,2024-08-23T07:25:26Z,5.0,"Everything perfect. I rent frequently. I had no problems. I recommend!
+Sbz-17156204044856",0.0,0.507,0.493,0.8294,positive,positive
+R156,2024-08-22T14:36:26Z,5.0,I have rented from KlassWagen every time and have been very pleased. The cars are new and the staff very friendly.,0.0,0.74,0.26,0.7708,positive,positive
+R157,2024-08-22T14:08:56Z,1.0,"Questionable business practices: 1 hour to pick up a car booked on the website (until you take out insurance that doubles the price of the planned rental), signing the contract on a tablet on which it is difficult, if not impossible, to read all the pages. Upon receiving the contract by email the next day, the exchange rate is not the one indicated (a price announced in euros but payment by card in lei and I did not check the rate 😞). Unscrupulous rental company in my opinion. To be avoided.",0.108,0.892,0.0,-0.8625,negative,negative
+R158,2024-08-22T11:50:17Z,5.0,"Very satisfied with the service!
+I recommend with confidence🔝💯
+SBZ167615502956969",0.0,0.46,0.54,0.8938,positive,positive
+R159,2024-08-22T10:43:24Z,5.0,"SBZ - 17431932611159
+As usual impeccable service!",0.0,1.0,0.0,0.0,neutral,positive
+R160,2024-08-20T05:52:39Z,5.0,"I was amazed by the professionalism with which I was treated from booking, picking up and dropping off the car. I highly recommend this car rental company. Thank you.",0.0,0.754,0.246,0.8173,positive,positive
+R161,2024-08-19T17:33:37Z,5.0,Everything is ok. SBZ-17132016883376,0.0,1.0,0.0,0.0,neutral,positive
+R162,2024-08-18T13:37:44Z,1.0,"I cannot recommend Klass Wagen in Sibiu. First, they ""recommended"" additional insurance, which would cover all conceivable damages. Then, they asked me to inspect the vehicle myself for any possible damage, without the employee even offering any indication of existing damage. The car itself was fine. Upon returning the vehicle, they expected it to be freshly washed. The suggestion that this was not listed in the terms and conditions was initially denied and only accepted upon presentation of the same. Then, of course, an employee thoroughly inspected possible damage and found a damage that was allegedly undocumented. Only after presenting extensive photos and videos before departure could they prove that the damage had already existed before the trip. Klass Wagen - in a class of its own, but certainly never for me again.",0.111,0.837,0.052,-0.7675,negative,negative
+R163,2024-08-17T07:46:30Z,1.0,"Never again a class car!
+
+We were pressured into booking completely unnecessary additional insurance by pointing out every tiny scratch on the car and telling us that €200 would be deducted from the €2,000 deposit.
+
+The car also has to be returned cleaned and washed: completely untypical for a car rental company!
+But of course, that wouldn't be necessary if you added the additional insurance (around €200)...
+
+The worry that a minor damage might occur ruined our day!
+
+The car was otherwise in top condition and very clean.
+
+I checked with check24, and the car is adequately insured, which makes the additional insurance completely unnecessary.
+For us, that would have meant that the additional insurance would have been more expensive than the rental for a week!!",0.106,0.85,0.044,-0.8667,negative,negative
+R164,2024-08-16T21:40:03Z,5.0,"At first, they forgot us at the airport, but when they picked us up, we were satisfied. Dacia Sandero. Great car. Everything was fine.",0.0,0.645,0.355,0.9109,positive,positive
+R165,2024-08-16T12:16:59Z,5.0,"The experience with KlassWagen was great!
+Their cars are perfect and the staff is professional! SBZ-173813424437715",0.0,0.625,0.375,0.855,positive,positive
+R166,2024-08-16T11:11:47Z,5.0,"Sbz-162110312784581.
+Rent a nearly new Dacia Sandero for 3 weeks, directly from the Klass Wagen website, with all-inclusive insurance. Impeccable service at a reasonable price.",0.0,1.0,0.0,0.0,neutral,positive
+R167,2024-08-15T08:10:27Z,1.0,"The most unpleasant and unprofessional company I've ever experienced.
+They brainwash you and use very unprofessional methods.
+They try to talk you into an incredibly expensive insurance policy over a very, very long period of time.
+Even though I repeatedly stated that I have fully comprehensive insurance, which covers everything.
+They tell you hair-raising stories about the expensive consequences of returning even the smallest scratch. They don't care about your own fully comprehensive insurance; they'll immediately deduct the money from your credit card. Deposit: €2,200 (!!!!).
+You also have to allow plenty of time for the return, as the car is thoroughly inspected from front to back, top to bottom, and bottom to bottom. They show you a list of the high fines you'll have to pay if even the slightest speck of dust is discovered, and they tell you that the repair costs are set at their rates.
+And this repeats itself over and over again. You can easily sit there for an hour before you finally get your car.
+You still have to agree to vacuum, dust, and car wash the car before returning it. Otherwise, you'll be fined again.
+
+Incredibly unprofessional, overpriced company that gets even more annoyed if you refuse the insurance they insist on selling you.
+
+They also advertise that they're located at Sibiu Airport. This is false. You show up at the agreed pick-up time, and there's no information, office, or representative. You have to wait until you're picked up to be taken to the nearest town. So, plan a good half day just for pick-up and drop-off.
+
+Stay away!!!!",0.09,0.839,0.07,-0.8336,negative,negative
+R168,2024-08-13T09:41:31Z,1.0,Very dubious company! Be careful and book with a reputable car rental company instead.,0.185,0.719,0.096,-0.358,negative,negative
+R169,2024-08-02T07:24:27Z,5.0,Great service in Sibiu. Thank you Mădălina,0.0,0.431,0.569,0.765,positive,positive
+R170,2024-08-01T12:20:57Z,5.0,Great service as usual. SBZ17001142869181,0.0,0.494,0.506,0.6249,positive,positive
+R171,2024-07-24T11:20:59Z,5.0,We were really pleased with the car. The service was excellent. We were picked up from the airport in a few minutes. The office is just outside Grosau. Everything was excellent. Thank you very much. Sbz-168712165390176,0.0,0.71,0.29,0.92,positive,positive
+R172,2024-07-23T10:49:26Z,5.0,Fast service for pick up and drop off. Everything was easy and hassle free. The staff was very friendly and very helpful. Highly recommend. SBZ-153916375271327,0.057,0.514,0.429,0.9293,positive,positive
+R173,2024-07-12T22:06:07Z,1.0,"Far too expensive insurance...or high penalty fees that you have to sign, or no car for what you paid so much for upfront...never again! STAY AWAY...also very far from the airport...When returning the car, they also complained about minor micro-scratches on the door, which, according to the handover report, had already been severely damaged upon handover...this raises a suspicion...the blocked deposit of €2,800 wasn't released...",0.215,0.785,0.0,-0.9348,negative,negative
+R174,2024-07-22T06:26:55Z,5.0,Everything went well with the car. It is important to take lots of photos when handing over.SBZ-168720311647666,0.0,0.794,0.206,0.4404,positive,positive
+R175,2022-07-21T07:09:25Z,5.0,"This is our second time renting a car and we highly recommend Klass Wagen. The staff make every effort to get their vehicles to customers quickly. The cars are also top-notch; some competitors could learn a thing or two from them. A big compliment to the staff. We will rent a car from Klass Wagen again the next time we're in Sibiu.
+We can recommend Klass Wagen 100 percent.
+Sbz-1539111417470",0.0,0.889,0.111,0.8122,positive,positive
+R176,2024-07-20T02:04:41Z,5.0,"Everything perfect, very friendly staff and a pleasant experience. SBZ-16989291232580",0.0,0.4,0.6,0.8883,positive,positive
+R177,2021-08-05T08:24:25Z,5.0,"Very reliable. Good, cheap. I recommend the worry-free package.
+Sbz-166519451790338 Hermann Schneider",0.0,0.638,0.362,0.6887,positive,positive
+R178,2024-07-18T08:39:18Z,5.0,"SBZ-17081810508373
+
+Hi,
+- I needed a car at short notice, from today to tomorrow.
+- it was resolved with a 5-minute phone call, after which I completed a check-in by email
+- the pick-up took a maximum of 10 minutes including payment
+- the car is ok, clean, without problems
+- fast delivery
+- I recommend, thank you very much!",0.0,0.822,0.178,0.8735,positive,positive
+R179,2024-07-15T13:45:14Z,5.0,"Friendly staff, great cars. I recommend
+Sbz 169923111967348",0.0,0.338,0.662,0.8689,positive,positive
+R180,2023-09-24T16:38:46Z,5.0,"Great, new cars, fair prices! SBZ16205493951532",0.0,0.374,0.626,0.7712,positive,positive
+R181,2024-07-13T13:42:07Z,5.0,"Clean and new cars, quality services. I recommend! SBZ-16381495892298",0.0,0.56,0.44,0.6696,positive,positive
+R182,2024-07-12T13:31:11Z,5.0,"SbZ-170110414241567
+I recommend with confidence. The cars are new, the entire rental process is very fast and the staff is very kind.",0.0,0.667,0.333,0.8588,positive,positive
+R183,2024-07-12T13:24:50Z,5.0,"Lovely and helpful people from the beginning to the last moment!
+Nice cars and very good experience can recommend!
+Feel free to take out O risk insurance, the trip will be much more pleasant",0.041,0.513,0.445,0.966,positive,positive
+R184,2024-07-11T11:04:52Z,5.0,"We rented a Dacia Jogger for over two weeks. Perfect service. All the employees were super friendly and very helpful. They provided good support when we had a flat tire. The price was fair. All the employees always made you feel like you, as a customer, were their top priority. I would give it six stars if I could and will definitely rent from here again next time.",0.0,0.668,0.332,0.9794,positive,positive
+R185,2024-07-11T11:32:07Z,5.0,"The car received was a very good one, quality service and friendly staff.SBZ-16951242113541",0.0,0.632,0.368,0.7501,positive,positive
+R186,2024-07-10T12:04:34Z,5.0,I am very satisfied. SBZ-164110124718696,0.0,0.564,0.436,0.4754,positive,positive
+R187,2024-07-10T11:13:52Z,5.0,"Very good and correct, they came to pick us up at the airport, and they brought us back with precision, thanks
+SBZ-1695905960337",0.0,0.766,0.234,0.7264,positive,positive
+R188,2024-07-07T10:07:58Z,5.0,"Ok car, cool people",0.0,0.308,0.692,0.5423,positive,positive
+R189,2024-07-06T13:28:06Z,5.0,"Great cars, friendly staff, good communication.
+Speed ​​and professionalism
+Sbz-16901851525542",0.0,0.407,0.593,0.8807,positive,positive
+R190,2024-07-06T12:30:33Z,5.0,"Very good services, well-maintained cars
+recommend
+CRA-16937154537777",0.0,0.468,0.532,0.6901,positive,positive
+R191,2024-07-06T11:36:18Z,5.0,"We are very satisfied. The rental station is close to Sibiu Airport, the cars are very well equipped, almost new, and very well maintained. Madalina looked after us very courteously and friendly. We would be happy to come back!",0.0,0.689,0.311,0.9364,positive,positive
+R192,2024-07-03T11:03:04Z,5.0,SBZ-16531459454228 everything perfect! :),0.0,0.222,0.778,0.7901,positive,positive
+R193,2024-07-01T13:05:21Z,5.0,"SBZ-168911405462272
+Highly recommended. Especially the very friendly staff at Klass Wagen in Sibiu. We have rented a car there several times.  Everything went very quickly and easily.  Always very happy.",0.0,0.675,0.325,0.9101,positive,positive
+R194,2024-06-29T06:57:25Z,5.0,"Sbz-167217341563999
+All OK",0.0,0.405,0.595,0.4466,positive,positive
+R195,2024-06-27T10:43:06Z,5.0,"Very fast and professional, the car was very good. Everything perfect.
+SBZ-16897365529915",0.0,0.583,0.417,0.7996,positive,positive
+R196,2024-06-27T10:34:28Z,5.0,"Quality services, quick pickup and friendly staff.  SBZ-16889382861442",0.0,0.686,0.314,0.4939,positive,positive
+R197,2024-06-26T13:41:14Z,5.0,"Very satisfied with the services offered, new cars I recommend with confidence. SBZ-16836213548336",0.0,0.529,0.471,0.8357,positive,positive
+R198,2024-06-25T16:25:03Z,5.0,"Great service and super nice staff!!
+Always with a great car Sibiu!!",0.0,0.332,0.668,0.9522,positive,positive
+R199,2024-06-25T12:21:45Z,5.0,"Everything was ok, new cars, friendly staff. I recommend with confidence. SBZ-16878145379361",0.0,0.5,0.5,0.8402,positive,positive
+R200,2024-06-25T11:49:51Z,5.0,Ex good SBZ168112444341064,0.0,0.408,0.592,0.4404,positive,positive

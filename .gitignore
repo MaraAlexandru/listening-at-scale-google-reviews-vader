@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+*.raw.json
+*.xlsx
+*.docx
+*.pdf
+.DS_Store

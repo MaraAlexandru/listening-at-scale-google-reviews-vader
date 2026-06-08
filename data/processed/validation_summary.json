@@ -1,0 +1,84 @@
+{
+  "validation_type": "rating-derived labels",
+  "rating_label_rule": {
+    "positive": "rating >= 4",
+    "neutral": "rating == 3",
+    "negative": "rating <= 2"
+  },
+  "warning": "Rating-derived labels are weak labels. They are useful for triangulation but are not a substitute for manual sentiment annotation.",
+  "vader_accuracy": 0.95,
+  "vader_macro_f1": 0.6357989113032341,
+  "vader_weighted_f1": 0.9693794428434198,
+  "vader_classification_report": {
+    "positive": {
+      "precision": 0.9941176470588236,
+      "recall": 0.9548022598870056,
+      "f1-score": 0.9740634005763689,
+      "support": 177.0
+    },
+    "neutral": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 0.0
+    },
+    "negative": {
+      "precision": 0.9545454545454546,
+      "recall": 0.9130434782608695,
+      "f1-score": 0.9333333333333333,
+      "support": 23.0
+    },
+    "accuracy": 0.95,
+    "macro avg": {
+      "precision": 0.649554367201426,
+      "recall": 0.6226152460492917,
+      "f1-score": 0.6357989113032341,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.9895668449197862,
+      "recall": 0.95,
+      "f1-score": 0.9693794428434198,
+      "support": 200.0
+    }
+  },
+  "tfidf_logistic_regression": {
+    "cross_validation_folds": 5,
+    "accuracy": 0.96,
+    "macro_f1": 0.601162695488414,
+    "weighted_f1": 0.96,
+    "classification_report": {
+      "positive": {
+        "precision": 0.9774011299435028,
+        "recall": 0.9774011299435028,
+        "f1-score": 0.9774011299435028,
+        "support": 177.0
+      },
+      "neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 0.0
+      },
+      "negative": {
+        "precision": 0.8260869565217391,
+        "recall": 0.8260869565217391,
+        "f1-score": 0.8260869565217391,
+        "support": 23.0
+      },
+      "accuracy": 0.96,
+      "macro avg": {
+        "precision": 0.601162695488414,
+        "recall": 0.601162695488414,
+        "f1-score": 0.601162695488414,
+        "support": 200.0
+      },
+      "weighted avg": {
+        "precision": 0.96,
+        "recall": 0.96,
+        "f1-score": 0.96,
+        "support": 200.0
+      }
+    }
+  }
+}
